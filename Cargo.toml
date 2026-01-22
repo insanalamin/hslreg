@@ -2,6 +2,26 @@
 name = "hslreg"
 version = "0.1.12"
 edition = "2021"
+authors = ["Insan Al-Amin"]
+description = "Minimal Docker-compatible container registry. Single binary, SQLite metadata, filesystem blobs."
+license = "Apache-2.0"
+repository = "https://github.com/insanalamin/hslreg"
+homepage = "https://hslreg.mecha.id"
+documentation = "https://docs.rs/hslreg"
+keywords = ["docker", "registry", "container", "oci", "image", "storage"]
+categories = ["web-programming", "development-tools"]
+readme = "README.md"
+exclude = [
+    "data/",
+    "*.db",
+    "*.db-shm",
+    "*.db-wal",
+    ".env",
+    ".git/",
+    "target/",
+    "k8s.yaml",
+    "hslreg-deployment-*.yaml",
+]
 
 [dependencies]
 anyhow = "1.0.100"
