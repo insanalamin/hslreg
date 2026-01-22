@@ -1,0 +1,63 @@
+# Data directory (database, blobs) - NEVER include in image!
+data/
+/data
+*.db
+*.db-shm
+*.db-wal
+
+# Build artifacts
+target/
+/target
+**/*.rs.bk
+*.pdb
+
+# Environment files (secrets!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Documentation (not needed in image)
+*.md
+README.md
+DOCS.md
+TALOS_DEPLOY.md
+
+# Kubernetes configs (not needed in image)
+k8s.yaml
+*.yaml
+*.yml
+
+# Dev scripts
+dev.sh
+*.sh
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+.dockerfile
